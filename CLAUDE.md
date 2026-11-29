@@ -253,7 +253,9 @@ Crafter (2026-11-29, owner: "two jobs" — the private Craft Lab in F:/novos pro
 with finished useful parts and NO API): docs/crafter/ is a BUILD OUTPUT of craft-lab (`npm run site` there), never edit it
 here. No runtime requests except the site's own files and web.poecdn.com item art; prices are a poe.ninja snapshot taken at
 build time (date in the crafter's footer) -> rerun `npm run site` to refresh, then commit here. Nav link "Crafter" + hero
-button "Crafter: simulador de craft" in docs/index.html.
+button "Crafter: simulador de craft" in docs/index.html. Its rules/sources/risks: F:/novos projetos/craft-lab/docs/legal.md (2026-11-29: craft-lab no
+longer calls pathofexile.com at all; the public crafter republishes RePoE mod data + hotlinks GGG art, tolerated
+like Craft of Exile/poedb but not licensed: take docs/crafter down the same day if GGG asks).
 Old note: pt-BR strings were written inline in the components (no i18n framework). Game names
 (zones, quests, bosses, items, gems) stay in English to match the owner's English client. Route
 instruction text is translated through `src/shared/routePtBR.ts`; `test/routePtBR.test.ts` fails if
